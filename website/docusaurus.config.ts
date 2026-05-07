@@ -9,12 +9,12 @@ const config: Config = {
   favicon: 'img/favicon.ico',
 
   // Set the production url of your site here
-  url: 'https://gorhom.github.io',
+  url: 'https://exodusforks.github.io',
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
   baseUrl: '/react-native-bottom-sheet/',
 
-  organizationName: 'gorhom',
+  organizationName: 'ExodusForks',
   projectName: 'react-native-bottom-sheet',
   trailingSlash: false,
 
@@ -29,7 +29,7 @@ const config: Config = {
           sidebarPath: './sidebars.ts',
           routeBasePath: '/',
           editUrl:
-            'https://github.com/gorhom/react-native-bottom-sheet/tree/master/website/docs',
+            'https://github.com/ExodusForks/react-native-bottom-sheet/tree/master/website/docs',
           lastVersion: 'current',
           versions: {
             current: {
@@ -58,7 +58,7 @@ const config: Config = {
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
           editUrl:
-            'https://github.com/gorhom/react-native-bottom-sheet/tree/master/website/blog',
+            'https://github.com/ExodusForks/react-native-bottom-sheet/tree/master/website/blog',
           // Useful options to enforce blogging best practices
           onInlineTags: 'warn',
           onInlineAuthors: 'warn',
@@ -101,7 +101,7 @@ const config: Config = {
           docsPluginId: 'default',
         },
         {
-          href: 'https://github.com/gorhom/react-native-bottom-sheet',
+          href: 'https://github.com/ExodusForks/react-native-bottom-sheet',
           label: 'GitHub',
           position: 'right',
         },
