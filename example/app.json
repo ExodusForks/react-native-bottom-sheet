@@ -2,7 +2,7 @@
   "expo": {
     "name": "BottomSheet",
     "slug": "BottomSheet",
-    "githubUrl": "https://github.com/gorhom/react-native-bottom-sheet",
+    "githubUrl": "https://github.com/ExodusForks/react-native-bottom-sheet",
     "version": "5.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",

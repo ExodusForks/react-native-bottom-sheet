@@ -1,6 +1,6 @@
 {
-  "name": "@gorhom/bottom-sheet",
-  "version": "5.2.13",
+  "name": "@exodus/bottom-sheet",
+  "version": "5.2.13-exodus.0",
   "description": "A performant interactive bottom sheet with fully configurable options 🚀",
   "main": "lib/commonjs/index",
   "module": "lib/module/index",
@@ -22,11 +22,11 @@
     "reanimated",
     "sheet"
   ],
-  "repository": "https://github.com/gorhom/react-native-bottom-sheet",
+  "repository": "https://github.com/ExodusForks/react-native-bottom-sheet",
   "author": "Mo Gorhom (https://gorhom.dev)",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/gorhom/react-native-bottom-sheet/issues"
+    "url": "https://github.com/ExodusForks/react-native-bottom-sheet/issues"
   },
   "homepage": "https://gorhom.dev/react-native-bottom-sheet/",
   "scripts": {
@@ -61,6 +61,7 @@
     "react-native-builder-bob": "^0.30.3",
     "react-native-gesture-handler": "~2.20.2",
     "react-native-reanimated": "~3.19.1",
+    "react-native-worklets": ">=0.8.0",
     "release-it": "^19.0.4",
     "typescript": "^5.8.3"
   },
@@ -70,7 +71,8 @@
     "react": "*",
     "react-native": "*",
     "react-native-gesture-handler": ">=2.16.1",
-    "react-native-reanimated": ">=3.16.0 || >=4.0.0-"
+    "react-native-reanimated": ">=3.16.0 || >=4.0.0",
+    "react-native-worklets": ">=0.8.0"
   },
   "peerDependenciesMeta": {
     "@types/react-native": {
